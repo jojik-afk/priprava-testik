@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="subject" content="History">
+    <meta name="topic" content="Češi a Slováci, čechoslovakismus, Slovenský štát, rozpad Československa">
+    <meta name="template" content="practice">
+    <meta name="collection" content="Texty pro Peška">
+    <title>Češi a Slováci – text s odpověďmi</title>
+    <style>
+        body {
+            font-family: Georgia, serif;
+            line-height: 1.8;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 20px;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .text-column {
+            padding-right: 20px;
+            border-right: 2px solid #e0e0e0;
+        }
+        .answers-column {
+            padding-left: 20px;
+            position: sticky;
+            top: 20px;
+            height: fit-content;
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
+            grid-column: 1 / -1;
+        }
+        h2 {
+            color: #e74c3c;
+            font-size: 1.2em;
+            margin-top: 30px;
+            margin-bottom: 10px;
+        }
+
+        /* === HIGHLIGHT STYLES === */
+        .highlight-1 { background-color: #fff3cd; border-left: 4px solid #ffc107; padding: 8px 10px; margin: 5px 0; display: block; }
+        .highlight-2 { background-color: #d1ecf1; border-left: 4px solid #17a2b8; padding: 8px 10px; margin: 5px 0; display: block; }
+        .highlight-3 { background-color: #d4edda; border-left: 4px solid #28a745; padding: 8px 10px; margin: 5px 0; display: block; }
+        .highlight-4 { background-color: #f8d7da; border-left: 4px solid #dc3545; padding: 8px 10px; margin: 5px 0; display: block; }
+        .highlight-5 { background-color: #e2e3e5; border-left: 4px solid #6c757d; padding: 8px 10px; margin: 5px 0; display: block; }
+        .highlight-6 { background-color: #d6d8f5; border-left: 4px solid #6610f2; padding: 8px 10px; margin: 5px 0; display: block; }
+        .highlight-7 { background-color: #d1f2eb; border-left: 4px solid #20c997; padding: 8px 10px; margin: 5px 0; display: block; }
+        .highlight-8 { background-color: #fde2e4; border-left: 4px solid #fd7e14; padding: 8px 10px; margin: 5px 0; display: block; }
+
+        /* === INLINE SPAN HIGHLIGHTS (for highlighting within a paragraph) === */
+        span.highlight-1 { background-color: #fff3cd; padding: 2px 4px; border-radius: 3px; border-left: none; margin: 0; display: inline; }
+        span.highlight-2 { background-color: #d1ecf1; padding: 2px 4px; border-radius: 3px; border-left: none; margin: 0; display: inline; }
+        span.highlight-3 { background-color: #d4edda; padding: 2px 4px; border-radius: 3px; border-left: none; margin: 0; display: inline; }
+        span.highlight-4 { background-color: #f8d7da; padding: 2px 4px; border-radius: 3px; border-left: none; margin: 0; display: inline; }
+        span.highlight-5 { background-color: #e2e3e5; padding: 2px 4px; border-radius: 3px; border-left: none; margin: 0; display: inline; }
+        span.highlight-6 { background-color: #d6d8f5; padding: 2px 4px; border-radius: 3px; border-left: none; margin: 0; display: inline; }
+        span.highlight-7 { background-color: #d1f2eb; padding: 2px 4px; border-radius: 3px; border-left: none; margin: 0; display: inline; }
+        span.highlight-8 { background-color: #fde2e4; padding: 2px 4px; border-radius: 3px; border-left: none; margin: 0; display: inline; }
+
+        /* === ANSWER BOXES === */
+        .answer-box {
+            background: #f8f9fa;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #3498db;
+        }
+        .answer-box h3 {
+            margin-top: 0;
+            color: #2c3e50;
+            font-size: 0.95em;
+        }
+        .answer-box p, .answer-box ul {
+            margin: 8px 0;
+            font-size: 0.9em;
+            line-height: 1.6;
+        }
+        .answer-box ul {
+            padding-left: 20px;
+        }
+
+        /* === LEGEND === */
+        .legend {
+            grid-column: 1 / -1;
+            background: #ffffff;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            border: 1px solid #dee2e6;
+        }
+        .legend h3 {
+            margin-top: 0;
+            color: #2c3e50;
+        }
+        .legend-item {
+            display: inline-block;
+            margin-right: 20px;
+            margin-bottom: 10px;
+        }
+        .legend-color {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            margin-right: 5px;
+            vertical-align: middle;
+            border-radius: 3px;
+            border-left: 4px solid transparent;
+        }
+
+        /* === RESPONSIVE === */
+        @media (max-width: 1024px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+            .text-column {
+                border-right: none;
+                padding-right: 0;
+            }
+            .answers-column {
+                padding-left: 0;
+                position: static;
+            }
+        }
+
+        .highlight-9 { background-color: #fff0f5; border-left: 4px solid #e91e63; padding: 8px 10px; margin: 5px 0; display: block; }
+        .highlight-10 { background-color: #e8f5e9; border-left: 4px solid #4caf50; padding: 8px 10px; margin: 5px 0; display: block; }
+        span.highlight-9 { background-color: #fff0f5; padding: 2px 4px; border-radius: 3px; border-left: none; margin: 0; display: inline; }
+        span.highlight-10 { background-color: #e8f5e9; padding: 2px 4px; border-radius: 3px; border-left: none; margin: 0; display: inline; }
+        span[class^="highlight-"] { -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+        .source { color: #555; font-size: 0.95em; }
+        .source .url { font-size: 0.85em; color: #888; word-break: break-all; }
+        .questions { padding-left: 28px; }
+        .answer-box h3 { overflow-wrap: anywhere; }
+        @media (max-width: 600px) { body { padding: 8px; } .container { padding: 16px; } }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Vztahy mezi Čechy a Slováky – Československo v historii</h1>
+        <p style="grid-column: 1 / -1; font-style: italic; color: #666;">Brebtová, Čulík, Kloudová, Řepková, Svobodová: Češi a Slováci. Bratři nebo sokové? — text s 10 otázkami, zvýrazněné odpovědi</p>
+
+        <div class="legend">
+            <h3>Legenda barev pro jednotlivé otázky:</h3>
+            <div class="legend-item"><span class="legend-color" style="background-color: #fff3cd; border-left-color: #ffc107;"></span>Otázka 1: Čechoslovakismus</div>
+            <div class="legend-item"><span class="legend-color" style="background-color: #d1ecf1; border-left-color: #17a2b8;"></span>Otázka 2: Spojení Slovenska s českými zeměmi</div>
+            <div class="legend-item"><span class="legend-color" style="background-color: #d4edda; border-left-color: #28a745;"></span>Otázka 3: „Civilizační mise“ Čechů</div>
+            <div class="legend-item"><span class="legend-color" style="background-color: #f8d7da; border-left-color: #dc3545;"></span>Otázka 4: Antagonismus mezi národy</div>
+            <div class="legend-item"><span class="legend-color" style="background-color: #e2e3e5; border-left-color: #6c757d;"></span>Otázka 5: Slovensko po Mnichovu</div>
+            <div class="legend-item"><span class="legend-color" style="background-color: #d6d8f5; border-left-color: #6610f2;"></span>Otázka 6: Proč byl Slovenský štát vnímán pozitivně</div>
+            <div class="legend-item"><span class="legend-color" style="background-color: #d1f2eb; border-left-color: #20c997;"></span>Otázka 7: Kdy a proč se to změnilo</div>
+            <div class="legend-item"><span class="legend-color" style="background-color: #fde2e4; border-left-color: #fd7e14;"></span>Otázka 8: Státoprávní změny 1945–92</div>
+            <div class="legend-item"><span class="legend-color" style="background-color: #fff0f5; border-left-color: #e91e63;"></span>Otázka 9: Příčiny rozpadu ČSFR</div>
+            <div class="legend-item"><span class="legend-color" style="background-color: #e8f5e9; border-left-color: #4caf50;"></span>Otázka 10: Názory politiků</div>
+        </div>
+
+        <div class="text-column">
+            <p class="source">M. Brebtová, J. Čulík, B. Kloudová, L. Řepková, M. Svobodová <em>Češi a Slováci. Bratři nebo sokové?</em><br><span class="url">https://www.hks.re/wiki/cesi_a_slovaci._bratri_nebo_sokove</span></p>
+            <h2>První republika</h2>
+            <p>18. října 1918 T. G. Masaryk jménem československé vlády proklamoval ve Washingtonské deklaraci nezávislé Československo jako demokratickou republiku. 28. října 1918 před desátou hodinou dopoledne byla přijata zpráva, že Rakousko-Uhersko přijalo nové podmínky prezidenta USA Wilsona, který prohlásil, že pouhá autonomie pro ujařmené národy nestačí. Vypukla spontánní manifestace Pražanů. Uprostřed nadšených davů byla proklamována nezávislost státu.</p>
+            <p class="highlight-2">Pro upevňování nového státu byla velmi důležitá situace na Slovensku. Na Slovensku v září toho roku vznikla Slovenská národní rada, a protože se bouřili také Jihoslované a Rumuni, tak i země Svatoštěpánské koruny (Uhersko) stály před rozpadem. 30. října se v Turčianském svatém Martině sešli přední slovenští politici. V přijaté Martinské deklaraci se přihlásili k právu na sebeurčení pro česko-slovenský národ. „Slovenský národ je čistka i rečovo i kulturní-historicky jednotného česko-slovenského národa. Na všetkých kultúrnych bojoch, ktoré viedol český národ a ktoré ho urobili známym na celom svete, mala účast i slovenská vetev.“ Tak se tedy zformoval nezávislý československý stát, k němuž byla na základě mírových jednání v Paříži i podle přání obyvatel připojena Podkarpatská Rus.</p>
+            <p>Jednoduše neprobíhalo soužití Čechů s Slováků. <span class="highlight-1">Kamenem úrazu se stala oficiální teorie tzv. čechoslovakismu, která - i při uznání svébytnosti slovenštiny - prosazovala, že jde o dvě větve jednoho národa. Tato myšlenka měla své zastánce i mezi Slováky, ale především své politické opodstatnění. Po celou dobu první republiky byla totiž německá menšina v ČSR početnější než slovenský národ a Češi představovali při vzniku republiky pouze asi 46% obyvatelstva. Jen „spojením“ obou národů se dosáhlo potřebné většiny.</span> <span class="highlight-3">Navíc Slováci v roce 1918 stáli na samém prahu zániku národa (díky tisícileté maďarizaci, která se na sklonku 19. století značně vyostřila) a až na výjimky neměli vlastní inteligenci. A tak to byli Češi, kteří založili a vedli Univerzitu Komenského, Slovenské národní divadlo, kteří nastoupili na místa Maďarů v státním aparátu, v nemocnicích, ve školách všech stupňů, kde vychovali generace slovenských vzdělanců.</span> <span class="highlight-4">Podobně jako v případě Němců se i vztahy se Slováky vyhrotily v době krize. Tehdy už nová slovenská inteligence těžce nesla, že místa jsou obsazena Čechy. Rostoucí nezaměstnanost nutila stále více Slováků k emigraci. Úplná autonomie by prý všechny problémy vyřešila, ale bylo zřejmé, že mnohým by ani autonomie nestačila. Oslava 1100 let od vysvěcení prvního kostela v Nitře se pak roku 1933 stala protivládní a protičeskou demonstrací, ačkoliv měla ukázat jednotu státu. Nejhorší bylo, že Slováci bezděčně nahrávali svými výpady snahám Hitlera i Maďarska na rozbití demokratické republiky.</span></p>
+            <p><span class="highlight-4">Je však třeba říci, že prudký vzrůst nacionalismu spadal i na vrub chyb vlády, zejména v hospodářské politice.</span> Ovšem krize byla těžkou zkouškou i pro český národ. Rozbití okleštěného Česko-Slovenska krátce po Mnichovu a vznik Slovenského štátu i vypovězení Čechů – to vše představovalo trpké zklamání. Republika jistě nedokázala dát svým národům vše, co chtěly a potřebovaly. Nelze však říci, že v ní panoval národnostní útlak a že pro své národy byla jen macechou (Augusta, Honzák, 1992).</p>
+            <h2>Druhá republika</h2>
+            <p class="highlight-5">Události po Mnichovu dopadly na zrazený národ jako rána za ranou. 5. října 1938 odstoupil prezident Beneš. Zatímco politici v Čechách diskutovali, kdo se stane Benešovým nástupcem, Hlinkova slovenská ĺudová strana (HSĹS) přijala už 6. října v Žilině Manifest slovenského národa, v němž vyhlásila autonomii Slovenska. K této iniciativě, která v Praze prakticky nenarazila na odpor, se přidaly i další slovenské politické strany. Předsedou autonomní vlády se stal dr. Jozef Tiso. 22. listopadu odhlasovalo Národní shromáždění ČSR nový název státu: Česko-Slovensko a přijalo zákon o autonomii Slovenska a Podkarpatské Rusi. 14. března 1939 vyhlásil slovenský sněm nezávislou Slovenskou republiku. Toto bolestivé místo česko-slovenských vztahů lze hodnotit jako černou zradu na Československu, které po roce 1918 zachránilo Slováky před pomaďarštěním, ale také jako vyvrcholení snahy Slováků o národní a státní nezávislost a svrchovanost.</p>
+            <p><span class="highlight-5">Zatímco zbytek republiky byl okupován Německem a vznikl Protektorát Čechy a Morava, Slovensko s Německem 23. března podepsalo smlouvu o „ochraně“, ale do určité míry zůstalo suverénním státem. K prvním krokům slovenské vlády patřilo vyhnání Čechů. Tisíce učitelů, úředníků, umělců, techniků či státních zaměstnanců, mnozí z těch, kteří pomáhali vychovávat slovenskou inteligenci, budovat státní správu, školství i průmysl, museli Slovensko rychle opustit.</span> <span class="highlight-6">Pro prostého Slováka nová situace přinášela výhody. Nemusel to být jen bezpracně získaný český či židovský majetek. Slovensko bylo také zbaveno české konkurence, která byla jistě nemilosrdná, a Německo se stalo vítaným odbytištěm výrobků i všech surovin a potravin.</span></p>
+            <p><span class="highlight-6">Mnoho Slováků bylo hrdých na to, že žijí v samostatném státě. Že mají vlastní vlajku, hymnu, prezidenta, vládu, vlastní peníze, poštovní známky a další znaky suverenity. Nemuseli se už cítit jako „mladší“ bratr, nikdo jim nevnucoval ideu jednotného československého národa, která mnohé urážela.</span> <span class="highlight-7">V prosinci 1943 bylo už zřejmé, že německý satelit – Slovenská republika – nevsadil na správnou kartu. V roce 1944 proběhlo Slovenské národní povstání. Slovenské národní povstání, ale především postup Rudé armády a československého armádního sboru osvobozujících území ČSR od německých vojsk, ale i od gardistů a úřadů slovenského státu znamenaly konec Slovenské republiky. Ta se jaksi zvolna rozpouštěla a spolu s ní – na několik desítek let – i idea samostatného slovenského státu. Většina Slováků už zase považovala za samozřejmé, že osvobozené Slovensko se znovu stane součástí Československé republiky. Mnozí si to i upřímně přáli. Ale bylo nemálo těch, kteří jen kalkulovali s tím, že bude lépe stát spolu s Čechy na straně vítězů, než aby zůstali poraženými spojenci Německa.</span> Ale idea samostatného slovenského státu nebyla zapomenuta a v příhodných podmínkách po pádu totality našla znovu uplatnění (Augusta, Honzák, 1999).</p>
+            <h2>Poslední fáze Československa</h2>
+            <p>Když válka skončila, přála si převážná většina Čechů a Slováků, aby obnovené Československo bylo lepší než to předválečné. Nový stát neměl být pouhou kopií první republiky. Proto byli ochotni souhlasit i s celou řadou nedemokratických opatření, jež ve svém programu košická vláda nabízela. Celá společnost byla prodchnuta myšlenkou národní jednoty a odmítala vše, co tuto harmonii ohrožovalo. Levicová orientace československé veřejnosti se promítla i do výsledku prvních poválečných voleb do parlamentu, které se konaly v roce 1946. Vítězně z nich vyšla Komunistická strana Československa. V novém státě se tak pozvolna otevíraly dveře nezákonnostem a zvůli.</p>
+            <p class="highlight-8">Po únoru 1948 byla nastolena vláda komunistů. 11.7. 1960 schválilo Národní shromáždění novou ústavu, která Československo prohlásila „socialistickým“ státem, přijalo nový název státu – Československá socialistická republika (ČSSR). 27.10. 1968 bylo uzákoněno federativní uspořádání státu. V jeho důsledku vznikla s platností od 1. 1. 1969 v rámci socialistického Československa Česká socialistická republika s vlastní vládou a s vlastním zákonodárným orgánem – Českou národní radou a Slovenská socialistická republika rovněž s vlastní vládou a se Slovenskou národní radou jakožto slovenským zákonodárným orgánem. V čele celého státu byla federální vláda a Federální shromáždění ČSSR.</p>
+            <p>Generální stávka 27. 11. 1989 byla naprostou prohrou komunistické vlády. Dne 10. 12. 1989 se úřadu ujala nová federální vláda, nazývaná „vládou národního porozumění“. Poté, co byla demokratizována federální vláda, proběhly obdobné změny ve vládách národních. Předsedou české vlády se stal Petr Pithart, předsedou vlády slovenské Vladimír Mečiar. Obnovení demokracie v Československu vytvářelo všechny předpoklady pro nalezení skutečně spravedlivého způsobu života českého a slovenského národa ve společném státě. <span class="highlight-9">Začaly se stále častěji ozývat hlasy volající po samostatnosti pro Slováky. Slováci své požadavky stále stupňovali.</span> <span class="highlight-8">Rozpoutala se tzv. „pomlčková válka“, která vyvrcholila přijetím nového názvu státu, jenž slůvko „socialistická“ již neobsahoval. Dochází ke vzniku České a Slovenské Federativní Republiky.</span> <span class="highlight-9">Řešení řady problémů se nepodařilo a ve sdělovacích prostředcích se objevila myšlenka na rozdělení Československa na dva samostatné státy. Vyvolala obrovské vzrušení jak v českých zemích, tak na Slovensku, a většina obyvatel ji odmítla. Situace v zemi se přitom vyhrocovala.</span></p>
+            <p class="highlight-9">Slovenský politik Fedor Gál v roce 1992 konstatoval: „Obávám se, že stát už se začal rozpadat: rozkazy ministra vnitra na Slovensko nedocházejí, armáda se pomalu, ale jistě rozděluje na českou a slovenskou, dělí se ekonomiky…“</p>
+            <p class="highlight-9">Značná část veřejnosti si rozdělení státu nepřála. Stále hlasitěji se ozývalo volání po referendu, jímž se mělo zjistit mínění většiny obyvatel. Lidové hlasování se nikdy nekonalo. Řada politických úvah se stavila proti umělému udržování Československa za každou cenu. Po obtížných jednáních, která byla ze slovenské strany mnohdy vedena tak, aby k dohodě dojít nemohlo, přestalo Československo k 1. lednu 1993 – po necelých 75 letech trvání – existovat. Vznikla samostatná Česká republika a samostatná Slovenská republika (Pernes, 1997).</p>
+            <p>Po oficiálním vzniku samostatných republik následovalo rozdělení státního majetku, závazků a kompetencí, revize státní hranice a udílení občanství.</p>
+            <h2>Ohlasy po rozpadu</h2>
+            <p>Dne 31.12. 2007 uplynulo 15 let od zániku federace. Rozpad ČSFR byl připomenut ve vysílání Českého rozhlasu, kde jako hosté byli přítomni bývalý politik, politolog a sociolog Fedor Gál a expředseda ODA a místopředseda vlády Jan Kalvoda.</p>
+            <p class="highlight-10"><strong>Fedor Gál</strong>, bývalý politik, politolog a sociolog: „Většina Čechů vnímala Slováky jako mladšího bratra, trošku nevychovaného, trošku nedovzdělaného, trošku zaostalého, ale milého. Všechny sociologické výzkumy, které znám, a to nejen z devadesátých let, ale i dnešní říkají, že Češi mají Slováky nejradši ze všech národností a národů, se kterými přichází do styku, to je fajn. Ale i přesto to byl ten pocit vztahu staršího, silnějšího a moudřejšího vůči Slovákům.“</p>
+            <p class="highlight-10"><strong>Jan Kalvoda</strong>, bývalý předseda ODA: „Česká politika totiž, podle mého soudu, mezi lety 1990 a 1992, přistupovala k problému legitimních národních aspirací Slovenska velmi lehkomyslně, trošku nadřazeně, a touto politikou vlastně nepřinutila ty skutečné slovenské separatisty, aby s tím programem separace obou států vystoupili na veřejnost. Málokdo si vzpomene, že národní střety v rámci federace střet národních politik odvíjely vlastně nepochopitelně, protože obě dvě politické reprezentace si přály společný stát, každá trošku jiný. A tím, že česká strana vlastně neexponovala to, jak nemožné je fungování společného státu na základě slovenských požadavků. Mávla rukou a řekla, to je nedospělost, to je nacionalismus, který si musí každý prožít, oni toho nechají, oni se vyřádí, tak tím vlastně česká politika ani neučinila pokus, aby federace byla zachráněna.“</p>
+            <p class="highlight-10"><strong>Fedor Gál</strong>: „Já jsem byl při tom a vím, kdo byli vítězi. Byli to například Vladimír Mečiar a Jan Svota, ti lidé zblízka byli politici pro mne nepřijatelní, politici, jejichž rétorika, jejichž politické chování bylo pro mne suverénní. A oni vyhráli. Politici, jako já, kteří chtěli zachovat federaci, prohráli. To znamená, že historická pravda je jejich. To oni budou v učebnicích zakladatelé nezávislé Slovenské republiky. Já mohu jenom říct, i s odstupem 15 let, že to byla hrozná chyba. Že to byla chyba, která postihla spoustu lidí, kteří byli zvyklí žit v Československu, pro které bylo Československo značka. Pro kterou hodně obětovali. Vědci byli zvyklí na československé týmy, umělci byli zvyklí na Československo jako na svůj parket, svojí arénu, podnikatelé, manželé, přátelství, komunity, mnozí utrpěli strašnou ránu. Ale dostali jsme se z toho, pro mladé lidi, kteří jsou narození někdy v devadesátém roce je Československo daleká historie a vůbec je to netrápí.“</p>
+            <h2>OTÁZKY:</h2>
+            <ol class="questions"><li>Co je to čechoslovakismus a jaké byly důvody jeho vzniku?</li><li>Na základě čeho bylo Slovensko spojeno s Českými zeměmi do jednoho státu?</li><li>Jak se projevovala „civilizační mise“ Čechů na Slovensku?</li><li>Popište příčiny a projevy antagonismu mezi oběma národy.</li><li>Jak se vyvíjela politická situace na Slovensku po Mnichovu?</li><li>Proč byl Slovenský štát mnohými svými občany vnímán pozitivně?</li><li>Kdy a proč se to změnilo?</li><li>Jak se legislativně změnilo státoprávní postavení Čechů a Slováků v letech 1945-92?</li><li>Co bylo hlavní příčino rozpadu Československa v r. 1992/3?</li><li>Shrňte názory výše citovaných politiků na vztah obou národů a rozpad společného státu.</li></ol>
+        </div>
+
+        <div class="answers-column">
+            <div class="answer-box" style="border-left-color: #ffc107;">
+                <h3>📌 Otázka 1: Co je to čechoslovakismus a jaké byly důvody jeho vzniku?</h3>
+                <p><strong>Odpověď:</strong> Oficiální teorie první republiky: Češi a Slováci jsou <strong>dvě větve jednoho národa</strong> (svébytnost slovenštiny se přitom uznávala).</p>
+                <ul>
+                    <li><strong>Hlavní důvod politický:</strong> Němců bylo v ČSR víc než Slováků, Češi tvořili jen asi 46 % obyvatel.</li>
+                    <li>Jen „spojením“ obou národů vznikla <strong>státotvorná většina</strong> vůči menšinám.</li>
+                    <li>Měl zastánce i mezi Slováky.</li>
+                </ul>
+            </div>
+            <div class="answer-box" style="border-left-color: #17a2b8;">
+                <h3>🤝 Otázka 2: Na základě čeho bylo Slovensko spojeno s Českými zeměmi do jednoho státu?</h3>
+                <p><strong>Odpověď:</strong> Na základě <strong>práva na sebeurčení</strong>:</p>
+                <ul>
+                    <li>Uhersko se rozpadalo, v září 1918 vznikla <strong>Slovenská národní rada</strong>.</li>
+                    <li><strong>Martinská deklarace (30. 10. 1918):</strong> slovenští politici se přihlásili k sebeurčení „česko-slovenského národa“.</li>
+                    <li>Slováci jako jazykově a kulturně-historicky součást jednotného čs. národa.</li>
+                    <li>Podkarpatská Rus připojena na základě mírových jednání v Paříži a přání obyvatel.</li>
+                </ul>
+            </div>
+            <div class="answer-box" style="border-left-color: #28a745;">
+                <h3>🎓 Otázka 3: Jak se projevovala „civilizační mise“ Čechů na Slovensku?</h3>
+                <p><strong>Odpověď:</strong> Slováci byli po staleté maďarizaci na prahu zániku a neměli vlastní inteligenci, proto Češi:</p>
+                <ul>
+                    <li>založili a vedli <strong>Univerzitu Komenského</strong> a <strong>Slovenské národní divadlo</strong>,</li>
+                    <li>nahradili Maďary ve <strong>státní správě, nemocnicích a školách</strong>,</li>
+                    <li>vychovali generace slovenských vzdělanců.</li>
+                </ul>
+            </div>
+            <div class="answer-box" style="border-left-color: #dc3545;">
+                <h3>⚔️ Otázka 4: Popište příčiny a projevy antagonismu mezi oběma národy.</h3>
+                <p><strong>Příčiny:</strong></p>
+                <ul>
+                    <li><strong>Hospodářská krize</strong> a chyby vlády v hospodářské politice.</li>
+                    <li>Nová slovenská inteligence nesla těžce, že <strong>místa obsadili Češi</strong>.</li>
+                    <li>Nezaměstnanost → emigrace Slováků.</li>
+                </ul>
+                <p><strong>Projevy:</strong></p>
+                <ul>
+                    <li>Požadavky <strong>autonomie</strong> (mnohým by nestačila ani ta).</li>
+                    <li><strong>Nitra 1933</strong> – oslava 1100 let kostela se stala protičeskou demonstrací.</li>
+                    <li>Slovenské výpady nahrávaly Hitlerovi a Maďarsku.</li>
+                </ul>
+            </div>
+            <div class="answer-box" style="border-left-color: #6c757d;">
+                <h3>📜 Otázka 5: Jak se vyvíjela politická situace na Slovensku po Mnichovu?</h3>
+                <ul>
+                    <li><strong>5. 10. 1938</strong> – abdikace Beneše.</li>
+                    <li><strong>6. 10. 1938</strong> – HSĽS vyhlásila v Žilině autonomii Slovenska; předsedou vlády <strong>Jozef Tiso</strong>.</li>
+                    <li><strong>22. 11. 1938</strong> – název Česko-Slovensko, zákon o autonomii Slovenska a Podkarpatské Rusi.</li>
+                    <li><strong>14. 3. 1939</strong> – slovenský sněm vyhlásil <strong>nezávislou Slovenskou republiku</strong>.</li>
+                    <li><strong>23. 3. 1939</strong> – „ochranná“ smlouva s Německem; vyhnání Čechů ze Slovenska.</li>
+                    <li><strong>Hodnocení:</strong> zrada na ČSR × vyvrcholení snahy o vlastní stát.</li>
+                </ul>
+            </div>
+            <div class="answer-box" style="border-left-color: #6610f2;">
+                <h3>💡 Otázka 6: Proč byl Slovenský štát mnohými svými občany vnímán pozitivně?</h3>
+                <ul>
+                    <li><strong>Národní hrdost:</strong> vlastní stát, vlajka, hymna, prezident, vláda, peníze, známky.</li>
+                    <li>Už nebyli „mladším bratrem“, nikdo jim nevnucoval <strong>čechoslovakismus</strong>.</li>
+                    <li><strong>Ekonomické výhody:</strong> získaný český a židovský majetek, zánik české konkurence, Německo jako odbytiště.</li>
+                </ul>
+            </div>
+            <div class="answer-box" style="border-left-color: #20c997;">
+                <h3>🔄 Otázka 7: Kdy a proč se to změnilo?</h3>
+                <ul>
+                    <li><strong>Kdy:</strong> od prosince 1943 bylo jasné, že německý satelit „vsadil na špatnou kartu“; <strong>1944 SNP</strong>.</li>
+                    <li><strong>Konec státu:</strong> SNP a hlavně postup Rudé armády a čs. armádního sboru.</li>
+                    <li><strong>Proč:</strong> Německo prohrávalo – většina chtěla zpět do ČSR; někdo upřímně, jiní z <strong>kalkulu</strong> (být na straně vítězů).</li>
+                </ul>
+            </div>
+            <div class="answer-box" style="border-left-color: #fd7e14;">
+                <h3>🏛️ Otázka 8: Jak se legislativně změnilo státoprávní postavení Čechů a Slováků v letech 1945–92?</h3>
+                <ul>
+                    <li><strong>1948</strong> – vláda komunistů.</li>
+                    <li><strong>11. 7. 1960</strong> – nová ústava, „socialistický“ stát: <strong>ČSSR</strong>.</li>
+                    <li><strong>27. 10. 1968</strong> – zákon o <strong>federaci</strong>; od 1. 1. 1969 ČSR a SSR s vlastními vládami a národními radami (ČNR, SNR); nad nimi federální vláda a Federální shromáždění.</li>
+                    <li><strong>1990</strong> – „pomlčková válka“ → nový název bez „socialistická“: <strong>ČSFR</strong>.</li>
+                    <li>(1. 1. 1993 – vznik samostatné ČR a SR.)</li>
+                </ul>
+            </div>
+            <div class="answer-box" style="border-left-color: #e91e63;">
+                <h3>💔 Otázka 9: Co bylo hlavní příčinou rozpadu Československa v r. 1992/3?</h3>
+                <p><strong>Odpověď:</strong> Rozhodnutí politiků, ne vůle většiny obyvatel.</p>
+                <ul>
+                    <li>Slováci po roce 1989 <strong>stupňovali požadavky</strong> na samostatnost.</li>
+                    <li>Problémy federace se nepodařilo vyřešit, stát se fakticky rozpadal (ministerstvo vnitra, armáda, ekonomika – Gál).</li>
+                    <li>Většina rozdělení nechtěla, ale <strong>referendum se nekonalo</strong>.</li>
+                    <li>Slovenská strana vedla jednání tak, aby k dohodě <strong>nedošlo</strong>; politici odmítli „umělé udržování“ státu.</li>
+                </ul>
+            </div>
+            <div class="answer-box" style="border-left-color: #4caf50;">
+                <h3>🗣️ Otázka 10: Shrňte názory výše citovaných politiků na vztah obou národů a rozpad společného státu.</h3>
+                <ul>
+                    <li><strong>Fedor Gál (vztah):</strong> Češi mají Slováky nejradši ze všech, ale vnímali je jako <strong>„mladšího bratra“</strong> – trochu nevychovaného, nedovzdělaného, zaostalého; postoj nadřazenosti.</li>
+                    <li><strong>Jan Kalvoda:</strong> česká politika 1990–92 byla k slovenským aspiracím <strong>lehkomyslná a nadřazená</strong>, mávla nad nimi rukou jako nad „nedospělostí“ a nepokusila se federaci zachránit.</li>
+                    <li><strong>Fedor Gál (rozpad):</strong> vyhráli separatisté (Mečiar, Slota) – rozdělení byla <strong>„hrozná chyba“</strong>, která postihla mnoho lidí; pro mladé je už ČSR daleká historie.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
